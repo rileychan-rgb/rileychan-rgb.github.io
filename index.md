@@ -4,5 +4,5 @@ Hi! I am an Accounting and Finance student at HKU interested in financial analys
 
 ## Group Project Links (Board Busyness & Firm Performance)
 Here is my ACCT3112 project!
-- **Project Repository:** https://github.com/caydenc0000-bit/board-busyness-firm-performance
-- **Live Site / Poster:** https://caydenc0000-bit.github.io/board-busyness-firm-performance/
+- **Project Repository:** [Board Busyness & Firm Performance (GitHub Repo)](https://github.com/caydenc0000-bit/board-busyness-firm-performance)
+- **Live Site / Poster:** [View Live Poster & Site](https://caydenc0000-bit.github.io/board-busyness-firm-performance/)
